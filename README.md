@@ -44,6 +44,7 @@ README.md          -> This documentation file
 **Command used:**
 ```bash
 xrun RTL/ALU.v Testbench/ALU_tb.v -access -rwc -gui &
+```
 
 This generates alu.vcd which can be viewed using:
 
